@@ -15,6 +15,10 @@ dependencies = [
     "astropy>=5.2", "astroquery>=0.4.6", "reproject>=0.9",
 ]
 
+[project.urls]
+Source = "https://github.com/AGEL-Survey/agel_xmatch"
+Documentation = "https://agel-xmatch.readthedocs.io/en/latest/"
+
 [project.optional-dependencies]
 notebooks = ["jupyterlab", "pillow>=9.0", "aplpy>=2.1"]
 docs = ["sphinx>=7", "sphinx-rtd-theme>=2", "myst-parser"]

@@ -1,5 +1,7 @@
 # AGEL Archive Pipeline
 
+[![Documentation Status](https://readthedocs.org/projects/agel-xmatch/badge/?version=latest)](https://agel-xmatch.readthedocs.io/en/latest/?badge=latest)
+
 A command-line pipeline that cross-matches the AGEL gravitational lens catalog
 against major astronomical archives, downloads the matched data, and generates
 postage stamp images.
@@ -167,7 +169,7 @@ examples/             # example catalogs and a trimmed sample of results
 docs/                 # Read the Docs source
 ```
 
-Full documentation is in `docs/` (built on Read the Docs).
+Full documentation: <https://agel-xmatch.readthedocs.io/en/latest/>
 
 ## License
 
