@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "agel-xmatch"
+version = "0.1.0"
+description = "Cross-match a target catalog against JWST, Chandra and other archives, download matches and make postage stamps"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.9"
+dependencies = [
+    "numpy>=1.23", "pandas>=1.5", "requests>=2.28", "matplotlib>=3.6",
+    "astropy>=5.2", "astroquery>=0.4.6", "reproject>=0.9",
+]
+
+[project.optional-dependencies]
+notebooks = ["jupyterlab", "pillow>=9.0", "aplpy>=2.1"]
+docs = ["sphinx>=7", "sphinx-rtd-theme>=2", "myst-parser"]
+
+[tool.setuptools]
+py-modules = ["archive_pipeline"]

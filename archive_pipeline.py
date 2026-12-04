@@ -28,6 +28,8 @@ Usage:
 Available archive names: jwst, chandra, xrism, xmm, erosita, erosmaster, swift
 """
 
+__version__ = "0.1.0"
+
 # ============================================================
 # ===                   CONFIGURATION                      ===
 # ============================================================
@@ -1332,6 +1334,7 @@ def set_output_dir(path):
 
 def parse_args():
     p = argparse.ArgumentParser(description="AGEL Archive Cross-Match Pipeline")
+    p.add_argument("--version", action="version", version=f"agel_xmatch {__version__}")
     p.add_argument("--catalog", metavar="CSV",
                    help=f"Input catalog CSV with RA/Dec/name columns "
                         f"(default: {INPUT_CATALOG_PATH})")
